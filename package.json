@@ -1,0 +1,12 @@
+{
+  "name": "linuxdo-bable",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "@babel/core": "latest",
+    "@babel/preset-env": "latest"
+  }
+}
