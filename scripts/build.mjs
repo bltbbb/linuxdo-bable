@@ -79,8 +79,8 @@ await fs.writeFile(
 function findRelativeJsImports(code, baseUrl) {
   const imports = new Set();
   const patterns = [
-    /\bimport\s+(?:[^"'()]*?\s+from\s*)?["'](\.[^"']+\.js)["']/g,
-    /\bexport\s+[^"']*?\s+from\s+["'](\.[^"']+\.js)["']/g,
+    /\bimport(?:[^"'()]*?from)?\s*["'](\.[^"']+\.js)["']/g,
+    /\bexport(?:[^"']*?from)\s*["'](\.[^"']+\.js)["']/g,
     /\bimport\s*\(\s*["'](\.[^"']+\.js)["']\s*\)/g
   ];
 

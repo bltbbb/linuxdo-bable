@@ -51,6 +51,10 @@ serve-legacy-js.js
 超时：30
 ```
 
+`serve-legacy-js.js` 使用 302 响应跳转到 GitHub Pages，不在 Loon 脚本里二次下载大文件。这样比 `$httpClient.get` 中转稳定。
+
+脚本内部目前只重写非 0 字节的已知文件，避免把 `vendor-gvfzcitk.digested.js` 这种构建时抓到空内容的文件替换掉。
+
 如果还需要单独禁用浏览器检测，可以再添加：
 
 ```regex
